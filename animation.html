@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Animation</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: #f0f0f0;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background: blue;
+            margin: 50px auto;
+
+            /* Animation properties */
+            transition: all 1s ease-in-out;
+        }
+
+        /* Animation effect */
+        .animate {
+            transform: translateX(100px) rotate(360deg);
+            background: red;
+            border-radius: 50%;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS and JavaScript Animation</h2>
+    <h2>By Suriya</h2>
+
+    <div class="box" id="myBox"></div>
+
+    <button onclick="startAnimation()">
+        FRONT
+    </button>
+
+    <button onclick="resetAnimation()">
+        BACK
+    </button>
+
+    <script>
+        // Function to start animation
+        function startAnimation() {
+            document.getElementById("myBox")
+                .classList.add("animate");
+        }
+
+        // Function to reset animation
+        function resetAnimation() {
+            document.getElementById("myBox")
+                .classList.remove("animate");
+        }
+    </script>
+
+</body>
+</html>
